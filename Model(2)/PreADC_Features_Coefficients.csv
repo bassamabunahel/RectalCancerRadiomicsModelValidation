@@ -1,0 +1,15 @@
+feature,coefficient
+original_shape_Flatness,-1.77
+original_shape_Maximum2DDiameterColumn,-0.158
+original_shape_Maximum3DDiameter,-0.00765
+log.sigma.2.0.mm.3D_firstorder_10Percentile,0.00226
+log.sigma.4.0.mm.3D_glcm_Idn,-5.61
+log.sigma.5.0.mm.3D_gldm_DependenceNonUniformityNormalized,0.307
+wavelet.LLH_glcm_Idn,-15.59
+wavelet.LHL_glcm_Idn,-3.05
+wavelet.LHH_glcm_Idn,-15.23
+wavelet.LHH_glrlm_RunVariance,-0.35
+wavelet.HLH_glcm_ClusterShade,0.125
+wavelet.HLH_glcm_Idn,-3.59
+wavelet.HLH_gldm_DependenceVariance,-0.012
+wavelet.HHL_glcm_Idn,-3.73

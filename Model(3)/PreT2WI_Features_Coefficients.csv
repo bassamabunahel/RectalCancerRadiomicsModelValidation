@@ -1,0 +1,8 @@
+feature,coefficient
+log-sigma-5-0-mm-3D_glszm_SmallAreaEmphasis,1.621
+wavelet-LHL_glcm_Correlation,-0.581
+wavelet-LHL_firstorder_10Percentile,0.66
+wavelet-HHL_glcm_MCC,-0.074
+wavelet-HHL_glcm_Imc1,0.984
+wavelet-HHL_firstorder_Kurtosis,-0.144
+wavelet-HHL_glszm_SmallAreaHighGrayLevelEmphasis,-0.07
